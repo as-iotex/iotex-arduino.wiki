@@ -33,6 +33,24 @@ cd build
 ./tests/iotex_unit_tests
 ```
 
+# Using the library in your application
+
+Include the IoTeX-Client main header in your program:
+
+`#include <IoTeXClient.h>`
+
+Create the `Connection` object, passing the connection details:
+
+```
+const char ip[] = "gateway.iotexlab.io";
+const char baseUrl[] = "iotexapi.APIService";
+const int port = 10000;
+Connection<Api> connection(ip, port, baseUrl);
+```
+
+You can find examples of most of the library methods under the [examples](https://github.com/as-iotex/iotex-arduino/tree/master/examples) directory
+
+
 # Debug logs
 
 Debug logs are disabled by default. Follow the instructions below to enable them
